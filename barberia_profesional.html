@@ -1,0 +1,572 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Royal Style | Barbería Premium</title>
+    <meta name="description" content="Barbería profesional con los mejores estilistas para cortes clásicos y modernos">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <style>
+        /* Animaciones y estilos personalizados */
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+        
+        .animate-fade-in {
+            animation: fadeIn 1s ease-out forwards;
+        }
+        
+        .nav-link {
+            position: relative;
+        }
+        
+        .nav-link::after {
+            content: '';
+            position: absolute;
+            width: 0;
+            height: 2px;
+            bottom: -2px;
+            left: 0;
+            background-color: #D1A054;
+            transition: width 0.3s ease;
+        }
+        
+        .nav-link:hover::after {
+            width: 100%;
+        }
+        
+        .service-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 15px 30px rgba(0,0,0,0.15);
+        }
+        
+        .barber-card:hover img {
+            transform: scale(1.05);
+        }
+    </style>
+</head>
+<body class="bg-gray-900 text-gray-100 font-sans overflow-x-hidden">
+    <!-- Navigation -->
+    <nav class="fixed w-full bg-gray-900 bg-opacity-90 z-50 shadow-xl">
+        <div class="container mx-auto px-6 py-4 flex justify-between items-center">
+            <div class="flex items-center">
+                <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/1dd7ecc5-fd25-45a7-8e18-a8296ef34203.png" alt="Logo de Royal Style Barbería - Tijeras cruzadas con diseño vintage sobre fondo negro" class="h-12 mr-3">
+                <span class="text-2xl font-bold text-white">Barber<span class="text-amber-600">Shop</span></span>
+            </div>
+            <div class="hidden md:flex space-x-8">
+                <a href="#inicio" class="nav-link text-white hover:text-amber-500">Inicio</a>
+                <a href="#servicios" class="nav-link text-white hover:text-amber-500">Servicios</a>
+                <a href="#galeria" class="nav-link text-white hover:text-amber-500">Galería</a>
+                <a href="#equipo" class="nav-link text-white hover:text-amber-500">Equipo</a>
+                <a href="#contacto" class="nav-link text-white hover:text-amber-500">Contacto</a>
+            </div>
+            <button class="md:hidden text-white focus:outline-none">
+                <i class="fas fa-bars text-2xl"></i>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="inicio" class="relative h-screen flex items-center justify-center bg-black overflow-hidden">
+        <div class="absolute inset-0 z-0">
+            <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/801e4d82-6ca7-4790-909d-72ce14d176dd.png" alt="Salón de barbería de lujo con espejos vintage, sillones de barbero clásicos y ambiente cálido con iluminación suave" class="w-full h-full object-cover opacity-50">
+        </div>
+        <div class="container mx-auto px-6 z-10 animate-fade-in">
+            <div class="max-w-3xl text-center">
+                <h1 class="text-4xl md:text-6xl font-bold mb-6 text-white">MAESTRÍA EN ESTILO <span class="text-amber-500">MASCULINO</span></h1>
+                <p class="text-xl md:text-2xl mb-8 text-gray-300">Donde la tradición se encuentra con la modernidad para crear tu mejor versión.</p>
+                <div class="flex flex-wrap justify-center gap-4">
+                    <a href="#contacto" class="px-8 py-3 bg-amber-600 hover:bg-amber-700 text-white font-medium rounded-full transition duration-300 transform hover:scale-105">Reserva ahora</a>
+                    <a href="#servicios" class="px-8 py-3 border-2 border-amber-500 text-amber-400 hover:bg-amber-500 hover:text-white font-medium rounded-full transition duration-300 transform hover:scale-105">Nuestros servicios</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="servicios" class="py-20 bg-gray-800">
+        <div class="container mx-auto px-6">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl md:text-4xl font-bold mb-4 text-white">NUESTROS <span class="text-amber-500">SERVICIOS</span></h2>
+                <p class="max-w-2xl mx-auto text-gray-300">Experiencia premium con productos de la más alta calidad para el cuidado masculino.</p>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-10">
+                <!-- Servicio 1 -->
+                <div class="service-card bg-gray-900 rounded-xl overflow-hidden shadow-lg transition-all duration-300">
+                    <div class="relative h-48 overflow-hidden">
+                      <center>  <img src="5.jpg" width="200"></center>
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold mb-2 text-white">Taper Fade</h3>
+                        <p class="text-gray-300 mb-4">Corte de cabello epico.</p>
+                        <div class="flex justify-between items-center">
+                            <span class="text-amber-500 font-bold text-lg">$250</span>
+                            <span class="text-gray-400 text-sm">45 min</span>
+                        </div>
+                    </div>
+                </div>
+                <!-- Servicio 2 -->
+                <div class="service-card bg-gray-900 rounded-xl overflow-hidden shadow-lg transition-all duration-300">
+                    <div class="relative h-48 overflow-hidden">
+                        <img src="7.jpg">
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold mb-2 text-white">Buzz Cut</h3>
+                        <p class="text-gray-300 mb-4">Corte Buzz Cut Disponible</p>
+                        <div class="flex justify-between items-center">
+                            <span class="text-amber-500 font-bold text-lg">$250</span>
+                            <span class="text-gray-400 text-sm">30 min</span>
+                        </div>
+                    </div>
+                </div>
+                <!-- Servicio 3 -->
+                <div class="service-card bg-gray-900 rounded-xl overflow-hidden shadow-lg transition-all duration-300">
+                    <div class="relative h-48 overflow-hidden">
+                        <img src="8.jpg">
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold mb-2 text-white">Mid Fade</h3>
+                        <p class="text-gray-300 mb-4">Corte de cabello.</p>
+                        <div class="flex justify-between items-center">
+                            <span class="text-amber-500 font-bold text-lg">$250</span>
+                            <span class="text-gray-400 text-sm">30 min</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section id="galeria" class="py-20 bg-gray-900">
+        <div class="container mx-auto px-6">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl md:text-4xl font-bold mb-4 text-white">GALERÍA DE <span class="text-amber-500">TRABAJOS</span></h2>
+                <p class="max-w-2xl mx-auto text-gray-300">Descubre la calidad y atención al detalle de nuestros servicios.</p>
+            </div>
+            <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-4">
+                <div class="gallery-item overflow-hidden rounded-lg shadow-xl cursor-pointer">
+                    <img src="1.jpg" width="800" height="800">
+                </div>
+                <div class="gallery-item overflow-hidden rounded-lg shadow-xl cursor-pointer">
+                    <img src="2.jpg">
+                </div>
+                <div class="gallery-item overflow-hidden rounded-lg shadow-xl cursor-pointer">
+                    <img src="3.jpg">
+                </div>
+                <div class="gallery-item overflow-hidden rounded-lg shadow-xl cursor-pointer">
+                    <img src="4.jpg">
+                </div>
+        </div>
+    </section>
+
+    <!-- Team Section -->
+    <section id="equipo" class="py-20 bg-gray-800">
+        <div class="container mx-auto px-6">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl md:text-4xl font-bold mb-4 text-white">NUESTRO <span class="text-amber-500">EQUIPO</span></h2>
+                <p class="max-w-2xl mx-auto text-gray-300">Profesionales certificados con años de experiencia en tendencias y técnicas modernas.</p>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+                <!-- Barbero 1 -->
+                <div class="barber-card bg-gray-900 rounded-xl overflow-hidden shadow-lg transition-all duration-300">
+                    <div class="relative h-64 overflow-hidden">
+                        <img src="Jhendry.jpg" width="300">
+                    </div>
+                    <div class="p-6 text-center">
+                        <h3 class="text-xl font-bold mb-1 text-white">Jhendry Arroyo</h3>
+                        <p class="text-amber-500 mb-3">CEO</p>
+                        <p class="text-gray-300 text-sm mb-4">5 años transformando el estilo de los hombres más exigentes.</p>
+                        <div class="flex justify-center space-x-4">
+                            <a href="#" class="text-gray-400 hover:text-amber-500"><i class="fab fa-instagram"></i></a>
+                            <a href="#" class="text-gray-400 hover:text-amber-500"><i class="fab fa-facebook-f"></i></a>
+                        </div>
+                    </div>
+                </div>
+                <!-- Barbero 2 -->
+                <div class="barber-card bg-gray-900 rounded-xl overflow-hidden shadow-lg transition-all duration-300">
+                    <div class="relative h-64 overflow-hidden">
+                        <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/5ce89e07-b2fd-4ada-8775-2059e15072d6.png" alt="Joven barbero con tatuajes en brazo haciendo corte degradado con precisión extrema" class="w-full h-full object-cover transition-transform duration-500">
+                    </div>
+                    <div class="p-6 text-center">
+                        <h3 class="text-xl font-bold mb-1 text-white">Javier Rojas</h3>
+                        <p class="text-amber-500 mb-3">Especialista en diseños urbanos</p>
+                        <p class="text-gray-300 text-sm mb-4">Revolucionando la barbería moderna con técnicas innovadoras.</p>
+                        <div class="flex justify-center space-x-4">
+                            <a href="#" class="text-gray-400 hover:text-amber-500"><i class="fab fa-instagram"></i></a>
+                            <a href="#" class="text-gray-400 hover:text-amber-500"><i class="fab fa-tiktok"></i></a>
+                        </div>
+                    </div>
+                </div>
+                <!-- Barbero 3 -->
+                <div class="barber-card bg-gray-900 rounded-xl overflow-hidden shadow-lg transition-all duration-300">
+                    <div class="relative h-64 overflow-hidden">
+                        <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/af4578a1-6fe2-43e9-b38e-d71241bf0535.png" alt="Barbero maduro con estilo retro mostrando técnica tradicional de afeitado con navaja" class="w-full h-full object-cover transition-transform duration-500">
+                    </div>
+                    <div class="p-6 text-center">
+                        <h3 class="text-xl font-bold mb-1 text-white">Manuel García</h3>
+                        <p class="text-amber-500 mb-3">Maestro barbero tradicional</p>
+                        <p class="text-gray-300 text-sm mb-4">3 generaciones de conocimiento en barbería clásica.</p>
+                        <div class="flex justify-center space-x-4">
+                            <a href="#" class="text-gray-400 hover:text-amber-500"><i class="fab fa-instagram"></i></a>
+                            <a href="#" class="text-gray-400 hover:text-amber-500"><i class="fab fa-youtube"></i></a>
+                        </div>
+                    </div>
+                </div>
+                <!-- Barbero 4 -->
+                <div class="barber-card bg-gray-900 rounded-xl overflow-hidden shadow-lg transition-all duration-300">
+                    <div class="relative h-64 overflow-hidden">
+                        <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/49db6690-940c-435d-b346-0dd9b66ad144.png" alt="Barbero joven con estilo moderno haciendo corte con máquina de precisión bajo luz profesional" class="w-full h-full object-cover transition-transform duration-500">
+                    </div>
+                    <div class="p-6 text-center">
+                        <h3 class="text-xl font-bold mb-1 text-white">David Torres</h3>
+                        <p class="text-amber-500 mb-3">Especialista en barbas</p>
+                        <p class="text-gray-300 text-sm mb-4">Premiado en competencias internacionales de diseño de barba.</p>
+                        <div class="flex justify-center space-x-4">
+                            <a href="#" class="text-gray-400 hover:text-amber-500"><i class="fab fa-instagram"></i></a>
+                            <a href="#" class="text-gray-400 hover:text-amber-500"><i class="fab fa-twitter"></i></a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section class="py-20 bg-gray-900">
+        <div class="container mx-auto px-6">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl md:text-4xl font-bold mb-4 text-white">OPINIONES DE <span class="text-amber-500">CLIENTES</span></h2>
+                <p class="max-w-2xl mx-auto text-gray-300">Lo que dicen quienes han vivido la experiencia Royal Style.</p>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Testimonio 1 -->
+                <div class="bg-gray-800 p-8 rounded-xl">
+                    <div class="flex items-center mb-4">
+                        <div class="flex -space-x-2">
+                            <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/72f4f5bd-4990-494e-8fd9-87a463261f60.png" alt="Retrato de hombre ejecutivo de 40 años con corte profesional satisfecho" class="w-12 h-12 rounded-full border-2 border-amber-500">
+                        </div>
+                        <div class="ml 
+4">
+                            <h4 class="text-white font-bold">Fernando López</h4>
+                            <div class="flex text-amber-400">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                            </div>
+                        </div>
+                    </div>
+                    <p class="text-gray-300">"Como ejecutivo que atiende clientes internacionales, mi imagen es crucial. Jhendry me ha ayudado a mantener un look profesional e impecable durante años. ¡El mejor servicio de la ciudad!"</p>
+                </div>
+                <!-- Testimonio 2 -->
+                <div class="bg-gray-800 p-8 rounded-xl">
+                    <div class="flex items-center mb-4">
+                        <div class="flex -space-x-2">
+                            <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/a358fb31-75cf-45fe-abdc-c3502ab3f6a5.png" alt="Joven universitario con estilo moderno sonriendo con satisfacción" class="w-12 h-12 rounded-full border-2 border-amber-500">
+                        </div>
+                        <div class="ml-4">
+                            <h4 class="text-white font-bold">Diego Ramírez</h4>
+                            <div class="flex text-amber-400">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                            </div>
+                        </div>
+                    </div>
+                    <p class="text-gray-300">"Javier es un artista. Siempre me sorprende con diseños frescos que combinan con mi estilo de vida activo. Además, el ambiente en el local es increíble, ¡me siento como en casa!"</p>
+                </div>
+                <!-- Testimonio 3 -->
+                <div class="bg-gray-800 p-8 rounded-xl">
+                    <div class="flex items-center mb-4">
+                        <div class="flex -space-x-2">
+                            <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/8498c419-c243-4b10-93cc-e46d50f1f7ae.png" alt="Hombre maduro con barba cuidada mostrando aprobación con gesto serio" class="w-12 h-12 rounded-full border-2 border-amber-500">
+                        </div>
+                        <div class="ml-4">
+                            <h4 class="text-white font-bold">Roberto Sánchez</h4>
+                            <div class="flex text-amber-400">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star-half-alt"></i>
+                            </div>
+                        </div>
+                    </div>
+                    <p class="text-gray-300">"Luego de años probando barberías, encontré en Royal Style la combinación perfecta de tradición y modernidad. David transformó mi barba descuidada en un rasgo distintivo de mi imagen."</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contacto" class="py-20 bg-gray-800">
+        <div class="container mx-auto px-6">
+            <div class="flex flex-col lg:flex-row">
+                <div class="w-full lg:w-1/2 mb-10 lg:mb-0 lg:pr-10">
+                    <h2 class="text-3xl md:text-4xl font-bold mb-6 text-white">CONTACTO</h2>
+                    <p class="text-gray-300 mb-6">Reserva tu cita o consulta por nuestros servicios. Estamos para atenderte.</p>
+                    
+                    <div class="mb-6">
+                        <div class="flex items-center mb-4">
+                            <div class="bg-amber-500 p-3 rounded-full mr-4">
+                                <i class="fas fa-map-marker-alt text-white"></i>
+                            </div>
+                            <div>
+                                <h4 class="text-white font-bold">Dirección</h4>
+                                <p class="text-gray-300">Av. Principal 1234, Local 56, Santiago Centro</p>
+                            </div>
+                        </div>
+                        <div class="flex items-center mb-4">
+                            <div class="bg-amber-500 p-3 rounded-full mr-4">
+                                <i class="fas fa-phone-alt text-white"></i>
+                            </div>
+                            <div>
+                                <h4 class="text-white font-bold">Teléfono</h4>
+                                <p class="text-gray-300">+56 2 2345 6789</p>
+                            </div>
+                        </div>
+                        <div class="flex items-center">
+                            <div class="bg-amber-500 p-3 rounded-full mr-4">
+                                <i class="far fa-clock text-white"></i>
+                            </div>
+                            <div>
+                                <h4 class="text-white font-bold">Horario</h4>
+                                <p class="text-gray-300">Lunes a Viernes: 9:00 - 20:00 hrs<br>
+                                Sábados: 10:00 - 18:00 hrs</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="flex space-x-4">
+                        <a href="#" class="bg-blue-600 hover:bg-blue-700 text-white p-3 rounded-full transition duration-300">
+                            <i class="fab fa-facebook-f"></i>
+                        </a>
+                        <a href="#" class="bg-pink-600 hover:bg-pink-700 text-white p-3 rounded-full transition duration-300">
+                            <i class="fab fa-instagram"></i>
+                        </a>
+                        <a href="#" class="bg-red-600 hover:bg-red-700 text-white p-3 rounded-full transition duration-300">
+                            <i class="fab fa-youtube"></i>
+                        </a>
+                    </div>
+                </div>
+                
+                <div class="w-full lg:w-1/2">
+                    <div class="bg-gray-900 p-8 rounded-xl shadow-xl">
+                        <h3 class="text-2xl font-bold mb-6 text-white">Reserva tu cita</h3>
+                        <form id="reservaForm">
+                            <div class="mb-4">
+                                <label for="nombre" class="block text-gray-300 mb-2">Nombre completo</label>
+                                <input type="text" id="nombre" class="w-full px-4 py-2 bg-gray-800 border border-gray-700 rounded focus:outline-none focus:border-amber-500 text-white" required>
+                            </div>
+                            <div class="mb-4">
+                                <label for="telefono" class="block text-gray-300 mb-2">Teléfono</label>
+                                <input type="tel" id="telefono" class="w-full px-4 py-2 bg-gray-800 border border-gray-700 rounded focus:outline-none focus:border-amber-500 text-white" required>
+                            </div>
+                            <div class="mb-4">
+                                <label for="email" class="block text-gray-300 mb-2">Correo electrónico</label>
+                                <input type="email" id="email" class="w-full px-4 py-2 bg-gray-800 border border-gray-700 rounded focus:outline-none focus:border-amber-500 text-white" required>
+                            </div>
+                            <div class="grid grid-cols-1 md:grid-cols-2 gap-4 mb-4">
+                                <div>
+                                    <label for="fecha" class="block text-gray-300 mb-2">Fecha</label>
+                                    <input type="date" id="fecha" class="w-full px-4 py-2 bg-gray-800 border border-gray-700 rounded focus:outline-none focus:border-amber-500 text-white" required>
+                                </div>
+                                <div>
+                                    <label for="hora" class="block text-gray-300 mb-2">Hora</label>
+                                    <select id="hora" class="w-full px-4 py-2 bg-gray-800 border border-gray-700 rounded focus:outline-none focus:border-amber-500 text-white" required>
+                                        <option value="">Seleccionar</option>
+                                        <option value="09:00">09:00 - 10:00</option>
+                                        <option value="10:00">10:00 - 11:00</option>
+                                        <option value="11:00">11:00 - 12:00</option>
+                                        <option value="12:00">12:00 - 13:00</option>
+                                        <option value="14:00">14:00 - 15:00</option>
+                                        <option value="15:00">15:00 - 16:00</option>
+                                        <option value="16:00">16:00 - 17:00</option>
+                                        <option value="17:00">17:00 - 18:00</option>
+                                        <option value="18:00">18:00 - 19:00</option>
+                                        <option value="19:00">19:00 - 20:00</option>
+                                    </select>
+                                </div>
+                            </div>
+                            <div class="mb-4">
+                                <label for="servicio" class="block text-gray-300 mb-2">Servicio</label>
+                                <select id="servicio" class="w-full px-4 py-2 bg-gray-800 border border-gray-700 rounded focus:outline-none focus:border-amber-500 text-white" required>
+                                    <option value="">Seleccionar servicio</option>
+                                    <option value="corte">Corte Clásico</option>
+                                    <option value="afeitado">Afeitado Premium</option>
+                                    <option value="barba">Tratamiento de Barba</option>
+                                    <option value="completo">Corte + Barba (Combo)</option>
+                                    <option value="otro">Otro (Especificar en notas)</option>
+                                </select>
+                            </div>
+                            <div class="mb-6">
+                                <label for="notas" class="block text-gray-300 mb-2">Notas adicionales</label>
+                                <textarea id="notas" rows="3" class="w-full px-4 py-2 bg-gray-800 border border-gray-700 rounded focus:outline-none focus:border-amber-500 text-white"></textarea>
+                            </div>
+                            <button type="submit" class="w-full bg-amber-600 hover:bg-amber-700 text-white font-bold py-3 px-4 rounded transition duration-300 transform hover:scale-105">
+                                Confirmar reserva
+                            </button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    </div>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 text-gray-400 py-12">
+        <div class="container mx-auto px-6">
+            <div class="flex flex-col md:flex-row justify-between">
+                <div class="mb-8 md:mb-0">
+                    <div class="flex items-center mb-4">
+                        <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/8961d427-e817-4085-a2fb-33daca2858f0.png" alt="Logo pequeño de Royal Style Barbería - Tijeras doradas sobre círculo negro" class="h-8 mr-2">
+                        <span class="text-xl font-bold text-white">ROYAL <span class="text-amber-500">STYLE</span></span>
+                    </div>
+                    <p class="max-w-xs">Barbería profesional dedicada a realzar tu estilo con técnicas tradicionales y modernas.</p>
+                </div>
+                <div class="grid grid-cols-2 md:grid-cols-3 gap-8">
+                    <div>
+                        <h4 class="text-white font-bold mb-4">Servicios</h4>
+                        <ul class="space-y-2">
+                            <li><a href="#" class="hover:text-white transition duration-300">Cortes de cabello</a></li>
+                            <li><a href="#" class="hover:text-white transition duration-300">Afeitado tradicional</a></li>
+                            <li><a href="#" class="hover:text-white transition duration-300">Tratamiento de barba</a></li>
+                            <li><a href="#" class="hover:text-white transition duration-300">Servicio a domicilio</a></li>
+                        </ul>
+                    </div>
+                    <div>
+                        <h4 class="text-white font-bold mb-4">Empresa</h4>
+                        <ul class="space-y-2">
+                            <li><a href="#" class="hover:text-white transition duration-300">Nosotros</a></li>
+                            <li><a href="#" class="hover:text-white transition duration-300">Equipo</a></li>
+                            <li><a href="#" class="hover:text-white transition duration-300">Trabaja con nosotros</a></li>
+                            <li><a href="#" class="hover:text-white transition duration-300">Blog</a></li>
+                        </ul>
+                    </div>
+                    <div>
+                        <h4 class="text-white font-bold mb-4">Legal</h4>
+                        <ul class="space-y-2">
+                            <li><a href="#" class="hover:text-white transition duration-300">Términos</a></li>
+                            <li><a href="#" class="hover:text-white transition duration-300">Privacidad</a></li>
+                            <li><a href="#" class="hover:text-white transition duration-300">Cookies</a></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+            <div class="border-t border-gray-800 mt-12 pt-8 flex flex-col md:flex-row justify-between items-center">
+                <p>© 2023 Royal Style Barbería. Todos los derechos reservados.</p>
+                <div class="flex space-x-6 mt-4 md:mt-0">
+                    <a href="#" class="hover:text-white transition duration-300"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#" class="hover:text-white transition duration-300"><i class="fab fa-twitter"></i></a>
+                    <a href="#" class="hover:text-white transition duration-300"><i class="fab fa-instagram"></i></a>
+                    <a href="#" class="hover:text-white transition duration-300"><i class="fab fa-tiktok"></i></a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Mobile Menu -->
+    <div id="mobileMenu" class="fixed inset-0 bg-gray-900 bg-opacity-95 z-50 hidden">
+        <div class="container mx-auto px-6 py-20 h-full flex flex-col">
+            <button id="closeMenu" class="self-end text-white text-3xl mb-12">
+                <i class="fas fa-times"></i>
+            </button>
+            <nav class="flex flex-col space-y-8 text-center">
+                <a href="#inicio" class="text-2xl text-white font-medium hover:text-amber-500 transition duration-300">Inicio</a>
+                <a href="#servicios" class="text-2xl text-white font-medium hover:text-amber-500 transition duration-300">Servicios</a>
+                <a href="#galeria" class="text-2xl text-white font-medium hover:text-amber-500 transition duration-300">Galería</a>
+                <a href="#equipo" class="text-2xl text-white font-medium hover:text-amber-500 transition duration-300">Equipo</a>
+                <a href="#contacto" class="text-2xl text-white font-medium hover:text-amber-500 transition duration-300">Contacto</a>
+            </nav>
+            <div class="mt-auto pt-12 text-center">
+                <a href="#contacto" class="inline-block px-8 py-3 bg-amber-600 hover:bg-amber-700 text-white font-medium rounded-full transition duration-300">Reservar cita</a>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        // Mobile menu toggle
+        const mobileMenu = document.getElementById('mobileMenu');
+        const openMenuBtn = document.querySelector('.fa-bars').parentElement;
+        const closeMenuBtn = document.getElementById('closeMenu');
+        
+        openMenuBtn.addEventListener('click', () => {
+            mobileMenu.classList.remove('hidden');
+            document.body.style.overflow = 'hidden';
+        });
+        
+        closeMenuBtn.addEventListener('click', () => {
+            mobileMenu.classList.add('hidden');
+            document.body.style.overflow = '';
+        });
+
+        // Smooth scrolling for navigation links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function(e) {
+                e.preventDefault();
+                
+                if(this.getAttribute('href') === '#') return;
+                
+                const target = document.querySelector(this.getAttribute('href'));
+                if(target) {
+                    window.scrollTo({
+                        top: target.offsetTop - 80,
+                        behavior: 'smooth'
+                    });
+                    
+                    // Close mobile menu if open
+                    if(!mobileMenu.classList.contains('hidden')) {
+                        mobileMenu.classList.add('hidden');
+                        document.body.style.overflow = '';
+                    }
+                }
+            });
+        });
+
+        // Form submission
+        document.getElementById('reservaForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            
+            // Get form values
+            const nombre = document.getElementById('nombre').value;
+            const telefono = document.getElementById('telefono').value;
+            const email = document.getElementById('email').value;
+            const fecha = document.getElementById('fecha').value;
+            const hora = document.getElementById('hora').value;
+            const servicio = document.getElementById('servicio').value;
+            const notas = document.getElementById('notas').value;
+            
+            // Here you would typically send this data to a server
+            console.log('Datos de reserva:', { nombre, telefono, email, fecha, hora, servicio, notas });
+            
+            // Show success message
+            alert(`Gracias ${nombre}, tu reserva para ${fecha} a las ${hora} ha sido recibida. Te enviaremos un correo de confirmación a ${email}.`);
+            
+            // Reset form
+            this.reset();
+        });
+
+        // Animate elements on scroll
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if(entry.isIntersecting) {
+                    entry.target.classList.add('animate-fade-in');
+                }
+            });
+        }, {
+            threshold: 0.1
+        });
+
+        document.querySelectorAll('.service-card, .barber-card, .gallery-item').forEach(el => {
+            observer.observe(el);
+        });
+    </script>
+</body>
+</html>
